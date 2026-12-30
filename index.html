@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACE Privacy Policy</title>
+<meta name="description" content="What data the ACE browser extension accesses, how it is used, and what is and is not shared.">
+<meta name="theme-color" content="#e2e1dd">
+<link rel="icon" type="image/png" href="icon-32.png">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap">
+<style>
+:root { --bg: #e2e1dd; --ink: #191b1a; --text: #4f504c; --line: #cfcec9; color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; color: var(--text); background-color: var(--bg);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .025 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  font: 300 clamp(18px, 1.1rem + .65vw, 26px)/1.57 Satoshi, 'Segoe UI', system-ui, sans-serif;
+  letter-spacing: -.005em;
+}
+main { width: min(975px, 100% - 48px); margin: 0 auto; padding: clamp(72px, 10.5vw, 200px) 0 120px; }
+.label, .meta, footer { font-size: 17px; font-weight: 400; letter-spacing: .08em; line-height: 1.6; }
+.label { max-width: none; display: flex; align-items: center; gap: 24px; margin: 0 0 32px; }
+.label::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+h1, h2, h3, strong { color: var(--ink); }
+h1 { margin: 0 0 24px; font-size: clamp(40px, 6vw, 62px); font-weight: 700; line-height: 1.15; letter-spacing: -.035em; }
+h2 { margin: 72px 0 24px; font-size: clamp(29px, 4vw, 40px); font-weight: 700; line-height: 1.2; letter-spacing: -.025em; text-wrap: balance; }
+h3 { margin: 40px 0 14px; font-size: 1.08em; font-weight: 700; line-height: 1.35; letter-spacing: -.01em; }
+h2 + h3 { margin-top: 0; }
+p, ul, h2, h3 { max-width: 710px; }
+p { margin: 0 0 26px; }
+ul { margin: 0 0 26px; padding-left: 1.1em; }
+li { margin-bottom: 14px; padding-left: .2em; }
+strong { font-weight: 500; }
+code { font: 400 .84em ui-monospace, 'Cascadia Mono', Consolas, monospace; color: var(--ink); overflow-wrap: anywhere; }
+.meta { margin: 36px 0 0; }
+header { padding-bottom: 72px; border-bottom: 1px solid var(--line); }
+header + h2 { margin-top: 56px; }
+a { color: var(--ink); text-decoration-thickness: 2px; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.contact { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+button { min-height: 44px; padding: 0 20px; border: 0; border-radius: 99px; background: var(--ink); color: #f4f3f0; font-family: inherit; font-size: 17px; font-weight: 500; line-height: 1; cursor: pointer; }
+button:hover { background: #3a3d3b; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+footer { margin-top: 88px; padding-top: 32px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="label">ACE browser extension</p>
+<h1>Privacy Policy</h1>
+<p>ACE ("the extension", "we") is a browser extension that provides CSS inspection, live editing, debugging tools, and an optional AI assistant for building and modifying web pages. This policy explains what data ACE accesses, how it is used, and what is and is not shared with third parties.</p>
+<p class="meta">Effective date: December 29, 2026</p>
+</header>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>ACE does not operate its own servers and does not collect, store, or sell any user data.</li>
+<li>ACE only reads the content of a web page when the user has explicitly turned ACE on for that tab.</li>
+<li>The optional AI assistant sends data directly from the user's browser to the third-party AI provider (OpenAI or DeepSeek) the user selects and configures, using an API key the user personally provides and controls. An optional second service, the "Jev decision layer", receives data only if the user adds a key for it.</li>
+<li>Before AI Chat sends anything for the first time, ACE shows what will be sent and to whom, and sends nothing unless the user chooses "Allow and send". Password and hidden form-field values are masked in the HTML that ACE sends to the AI provider.</li>
+<li>ACE sends no analytics or telemetry to anyone and does no tracking.</li>
+</ul>
+<h2 id="accesses">Data ACE accesses</h2>
+<h3>Website content</h3>
+<p>When the user activates ACE on a tab (via the toolbar icon or keyboard shortcut), ACE can read the DOM structure, HTML, and CSS of that page in order to power its inspection, live-editing, and AI features. This only happens on tabs where the user has explicitly turned ACE on. ACE does not run in the background on tabs it hasn't been activated on.</p>
+<h3>User-provided content</h3>
+<ul>
+<li>Chat messages the user sends to the built-in AI assistant.</li>
+<li>Reference images the user optionally uploads (for example, to ask the assistant to recreate a design).</li>
+<li>The relevant HTML/CSS the assistant reads from the page, or edits on the user's instruction, as part of a conversation, together with the page address.</li>
+<li>Snapshots of the page, when the assistant needs a visual check of its work. A snapshot shows whatever is visible on screen.</li>
+<li>The user's own API key for OpenAI or DeepSeek, and for a Jev provider, if the user chooses to use those services.</li>
+</ul>
+<h3>What ACE does not collect</h3>
+<ul>
+<li>No browsing history across sites.</li>
+<li>No personally identifiable information (name, email, physical address).</li>
+<li>No financial or payment information.</li>
+<li>No health information.</li>
+<li>No location data.</li>
+<li>No analytics or telemetry sent to anyone. ACE keeps numeric performance counts of the last 100 assistant runs (durations, token counts) on the device only.</li>
+</ul>
+<h2 id="use">How data is used</h2>
+<ul>
+<li>Website content and chat messages are used solely to power the feature the user explicitly requested (for example, generating or editing CSS, answering a question about the current page) in that session.</li>
+<li>When the AI assistant is used, the relevant chat messages, page content, and any uploaded images are sent directly from the user's browser to the third-party AI API endpoint (<code>api.openai.com</code> or <code>api.deepseek.com</code>) using the user's own API key. ACE has no backend server of its own and does not see, store, or process this data itself.</li>
+<li><strong>Optional Jev decision layer:</strong> if the user adds a Jev key in API Settings, the user's request, the planned edits, and short text excerpts and style values of the elements involved are also sent to the Jev provider the user selected, to review those edits. This is off by default and stops when the key is removed or the mode is set to "Off".</li>
+<li><strong>Consent:</strong> the first time the AI assistant is about to send a request, ACE shows a notice naming the provider and listing what is sent (the message, the page address and the needed HTML/CSS, attached files and images, page snapshots, and earlier messages of the same conversation). Nothing is sent unless the user chooses "Allow and send"; "Not now" sends nothing. The choice is stored locally, and the notice is shown again if what is sent, or to whom, changes materially.</li>
+<li><strong>Masking:</strong> in the HTML sent to the AI provider, the values of password and hidden form fields (which often hold session or CSRF tokens) and CSRF/token meta tags are replaced with "[redacted]", and CSP nonces are removed. Text the user has typed into form fields is not included in that HTML. Page snapshots are images of the screen and are not masked, so AI Chat should only be used on pages whose content the user may share.</li>
+<li>No data is used for advertising, profiling, or any purpose unrelated to the feature the user invoked.</li>
+</ul>
+<h2 id="storage">Data storage</h2>
+<ul>
+<li>User preferences (theme, layout, which tabs currently have ACE active) and the user's API keys, if provided, are stored locally in the browser via the <code>chrome.storage.local</code> API.</li>
+<li>Websites built in ACE Projects (pages, stylesheets, images, the site specification, build journals, export history and any screenshots the user captures as evidence) are stored locally in the browser's IndexedDB for the extension. They stay on the device until the user deletes the project, exports a backup, or uninstalls the extension.</li>
+<li>Chat conversations are stored locally via <code>chrome.storage.local</code>, separately per project; deleting a project does not delete its conversations.</li>
+<li>Nothing is transmitted to, or stored on, any server operated by ACE's developer. ACE does not have one.</li>
+</ul>
+<h2 id="third-parties">Third-party services ACE communicates with</h2>
+<ul>
+<li><strong>api.openai.com / api.deepseek.com</strong>: only if the user has configured an API key and actively uses the AI assistant. Subject to that provider's own privacy policy and terms of service.</li>
+<li><strong>api.typesafe.ai, thejevai.com or jevmodel.net</strong>: only the one the user selected, and only if the user added a Jev key. Subject to that provider's own privacy policy and terms of service.</li>
+<li><strong>api.fontshare.com, fonts.googleapis.com, fonts.gstatic.com</strong>: to load fonts the user previews in the typography library and font inspector, and a few display fonts used in ACE's widget. ACE's main interface fonts are bundled with the extension. These are standard font-loading network requests; no personal or page data is sent with them.</li>
+<li><strong>A form-delivery service chosen by the user</strong>: only when the user clicks "Test" for a form in an ACE project, a single test submission (placeholder name, email and message, no page or personal data) is sent to the endpoint the user configured. Published sites send visitor form data directly to that service; ACE is not involved.</li>
+</ul>
+<h2 id="sharing">Data sharing and sale</h2>
+<p>ACE does not sell user data. ACE does not share data with any third party except as described above: the AI provider and optional Jev provider the user personally configures and chooses to use, the font services listed in this policy, and a form-delivery service the user configures and tests.</p>
+<h2 id="limited-use">Limited Use</h2>
+<p>ACE's use of information received from Google APIs and from the browser adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements. User data is used only to provide ACE's single purpose: inspecting, editing and building web pages. It is never sold, never used for advertising or credit decisions, and never read by the developer.</p>
+<h2 id="control">User control</h2>
+<ul>
+<li>The AI assistant is entirely optional. Without an API key configured, ACE's inspection and editing features work without ever contacting an AI provider.</li>
+<li>The <code>/diagnostics</code> command creates a report only on request, saves it as a local file, and excludes API keys, page content, chat messages, file names and URLs. Nothing is sent anywhere.</li>
+<li>The user can remove each stored API key at any time with "Remove key" in the AI chat's API Settings. Uninstalling the extension removes all locally stored data.</li>
+</ul>
+<h2 id="children">Children's privacy</h2>
+<p>ACE is a developer tool not directed at children and does not knowingly collect data from children.</p>
+<h2 id="changes">Changes to this policy</h2>
+<p>This policy may be updated as ACE's features evolve. The effective date above will be updated whenever a material change is made, and ACE asks for consent again if what the AI assistant sends, or to whom, changes.</p>
+<h2 id="contact">Contact</h2>
+<p>Questions about this policy or about ACE:</p>
+<p class="contact"><a id="email" href="mailto:acebysandor@gmail.com">acebysandor@gmail.com</a> <button type="button" id="copy-email">Copy address</button></p>
+<footer>ACE 1.2.0</footer>
+</main>
+<script>
+document.getElementById('copy-email').addEventListener('click', async (e) => {
+  const btn = e.currentTarget, el = document.getElementById('email');
+  try { await navigator.clipboard.writeText(el.textContent); btn.textContent = 'Copied'; }
+  catch (_) {
+    const r = document.createRange(); r.selectNodeContents(el);
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    btn.textContent = 'Selected, press Ctrl+C';
+  }
+  setTimeout(() => { btn.textContent = 'Copy address'; }, 2000);
+});
+</script>
+</body>
+</html>
